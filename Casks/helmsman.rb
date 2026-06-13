@@ -7,5 +7,5 @@ cask "helmsman" do
   desc "macOS-native Kubernetes cluster manager"
   homepage "https://github.com/hashir-ayaz/helmsman"
 
-  app "Helmsman.app"
+  app "k67s.app", target: "Helmsman.app"
 end
