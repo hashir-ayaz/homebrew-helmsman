@@ -1,11 +1,15 @@
 cask "helmsman" do
-  version "1.0.0"
-  sha256 "a1c6fcf6a8dc88af9484934d48afb654235b2bbd8a4e3feff9486e000be7730c"
+  version "1.1"
+  sha256 "34e54d24ecfcfde6ae8879659df0e5741d4a2d8ed31334b00e5cd95a1ea24c90"
 
-  url "https://github.com/hashir-ayaz/helmsman/releases/download/v#{version}/Helmsman.dmg"
+  url "https://ltfgqzlshgkzbuugaakp.supabase.co/storage/v1/object/public/helmsman-dmg/Helmsman.dmg"
   name "Helmsman"
-  desc "macOS-native Kubernetes cluster manager"
-  homepage "https://github.com/hashir-ayaz/helmsman"
+  desc "Native Kubernetes cluster manager"
+  homepage "https://helmsman-landing.vercel.app/"
+
+  depends_on :macos
 
   app "Helmsman.app"
+
+  zap trash: "~/Library/Preferences/hashir-ayaz.k67s.plist"
 end
